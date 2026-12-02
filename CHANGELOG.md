@@ -1,6 +1,32 @@
 # Changelog
 
 
+## v0.9.0
+
+[compare changes](https://github.com/sewadahapp/serangkai/compare/v0.8.0...v0.9.0)
+
+### 🚀 Enhancements
+
+- **rangka:** Live data for interactive HTML rangka ([8a9ab1c](https://github.com/sewadahapp/serangkai/commit/8a9ab1c))
+- **preview:** Allow HTML rangka to go full screen ([6bf143c](https://github.com/sewadahapp/serangkai/commit/6bf143c))
+- **rangka-data:** Clear, duplicate, and a keyed bridge ([feb035d](https://github.com/sewadahapp/serangkai/commit/feb035d))
+
+### 🔥 Performance
+
+- **db:** Run local SQLite in WAL mode ([de2e3ac](https://github.com/sewadahapp/serangkai/commit/de2e3ac))
+
+### 🩹 Fixes
+
+- **rangka-data:** Enforce limits atomically and quiet missing reads ([43f1d87](https://github.com/sewadahapp/serangkai/commit/43f1d87))
+
+### ✅ Tests
+
+- **cloudflare:** Cover rangka data and its limits on local D1 ([a10e4fe](https://github.com/sewadahapp/serangkai/commit/a10e4fe))
+
+### ❤️ Contributors
+
+- Wicaksana Pratama <wicaksanapratama@gmail.com>
+
 ## v0.8.0
 
 [compare changes](https://github.com/sewadahapp/serangkai/compare/v0.7.0...v0.8.0)
